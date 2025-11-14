@@ -1,0 +1,20 @@
+Subject: Urgent: Your Account Will Be Locked!
+
+From: "Security Team" <support@secure-verification-login.com>
+To: you@example.com
+
+Dear Customer,
+
+We detected unauthorized activity in your account.
+Your account will be permanently locked in 24 hours unless you verify your information immediately.
+
+Please confirm your identity by clicking the link below:
+
+Verify Now → https://example.com.security-check-login.co
+
+Failure to act now will result in account suspension.
+
+Thank you,
+Account Support Team
+
+Attachment: Invoice_Receipt.zip
